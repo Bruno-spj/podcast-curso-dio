@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "podcastName": "flow",
+    "episodeName": "flow #1",
+    "duration": "1:00:00",
+    "categories": [
+      "entrevista",
+      "humor",
+      "bodybuilding"
+    ]
+  },
+  {
+    "id": 2,
+    "podcastName": "ticaraticast",
+    "episodeName": "ticaraticast #2",
+    "duration": "0:30:00",
+    "categories": [
+      "entrevista",
+      "humor"
+    ]
+  },
+  {
+    "id": 3,
+    "podcastName": "javapro",
+    "episodeName": "javapro #3",
+    "duration": "2:00:00",
+    "categories": [
+      "tecnologia",
+      "programação",
+      "java"
+    ]
+  }
+]
